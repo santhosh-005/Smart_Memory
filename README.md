@@ -1,8 +1,8 @@
-# 🧠 SmartMemory - Intelligent Email Memory System
+# 🧠 SmartMemory - Intelligent Memory System
 
-An intelligent email processing system that creates a knowledge graph of email relationships using vector embeddings and AI analysis.
+An intelligent data processing system that creates a knowledge graph of data relationships using vector embeddings and AI analysis.
 
-## 🎯 What It Does
+## 🎯 What It Does (example: email)
 
 SmartMemory automatically processes emails to:
 - **Generate vector embeddings** using Google Gemini AI
